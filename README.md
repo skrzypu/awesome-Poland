@@ -23,3 +23,7 @@ Za pomocą aplikacji na telefonie możemy zobaczyć co jest w naszej najbliższe
 https://www.znaczki-turystyczne.pl/ Drewniane znaczki do zbierania jako pamiątka. Na stronie jest mapa znaczkowych miejsc dzięki czemu łatwiej jest tworzyć wycieczkę.
 
 https://questy.org.pl/ Gry terenowe pomagające zwrócić uwagę na to co jest ciekawe
+
+## Finance & EU Regulation (Central Europe)
+
+- **[CryptoCzechia — Poland vs Czechia vs Slovakia Crypto Tax & MiCA Guide (2026–2027)](https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_poland)** — Independent comparison of Polish PIT-38 (19% flat, tax-neutral crypto-to-crypto swaps), Czech 3-year time test, Slovak tax rules & EU MiCA/DAC8.
